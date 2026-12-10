@@ -12,9 +12,5 @@ also read this [document](https://docs.google.com/document/d/1xyQKaJMk572q85EjMQ
 me and my < [three](https://github.com/L1tCigarett3) 3
 
 　
-<details>
-    <summary>Click me</summary>
-    [bunny-town](https://github.com/Bunny-town)
-</details>
 
-🏆 :ㅤ[pt-friendships tyy family<3](https://github.com/pt-friendships)ㅤ[ponytowns-rewards](https://github.com/ponytowns-rewards)ㅤ[pt-hall-of-fans](https://github.com/pt-hall-of-fans)ㅤ[music-town](https://github.com/music-town)ㅤ[the-tempist](https://github.com/THE-TEMPIST)ㅤ[pt-everypony](https://github.com/pt-everypony)ㅤ[pt-ship-nominations onethree](https://github.com/pt-ship-nominations)ㅤ[ship-town as yurist1c](https://github.com/ship-town)ㅤ[pt-nominations](https://github.com/pony-town-nominations)ㅤ[pt-of-christmas](https://github.com/PT-OF-CHRISTMAS)ㅤ[pt-fandom](https://github.com/pt-fandom)ㅤ
+🏆 :ㅤ[pt-friendships tyy family<3](https://github.com/pt-friendships)ㅤ[ponytowns-rewards](https://github.com/ponytowns-rewards)ㅤ[pt-hall-of-fans](https://github.com/pt-hall-of-fans)ㅤ[music-town](https://github.com/music-town)ㅤ[the-tempist](https://github.com/THE-TEMPIST)ㅤ[pt-everypony](https://github.com/pt-everypony)ㅤ[pt-ship-nominations onethree](https://github.com/pt-ship-nominations)ㅤ[ship-town as yurist1c](https://github.com/ship-town)ㅤ[pt-nominations](https://github.com/pony-town-nominations)ㅤ[pt-of-christmas](https://github.com/PT-OF-CHRISTMAS)ㅤ[pt-fandom](https://github.com/pt-fandom)ㅤ[bunny-town](https://github.com/Bunny-town)
