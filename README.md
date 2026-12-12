@@ -12,7 +12,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=EDFBFF&background=0301F600&vCenter=true&width=130&height=23&lines=In+love+with+my)](https://git.io/typing-svg)<a href="https://github.com/L1tCigarett3"><img src="https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=F6BCFF&background=0301F600&vCenter=true&width=50&height=23&lines=Three" alt="Typing SVG" /></a>ㅤ**♡゙** [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=AFA1FF&background=0301F600&vCenter=true&width=20&height=23&lines=16)](https://git.io/typing-svg) [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=3153F3&background=0301F600&vCenter=true&width=160&height=23&lines=%26%E3%85%A4OneThree+love)](https://git.io/typing-svg)
 
-<a href="https://doublenurse.atabook.org">
+<a href="https://algebralien.atabook.org">
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled531_20261211111608.png" width="120"></a> <img src="https://file.garden/aeWblX8drAn4J6VK/Sis78.gif" width="49">
 <a href="https://decomytree.net/t/PBpyq9"> 
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled531_20261211111800.png" width="120"></a> <img src="https://file.garden/aeWblX8drAn4J6VK/Sis78.gif" width="49">
